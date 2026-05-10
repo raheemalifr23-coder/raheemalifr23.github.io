@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 60px;
+}
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+.nav-links a {
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+.nav-links a:hover {
+  opacity: 1;
+}
+.hero {
+  padding: 120px 60px;
+}
+
+.hero h1 {
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 1.1;
+  max-width: 800px;
+  margin-bottom: 50px;
+}
+.btn {
+  display: inline-block;
+  border: 1px solid #ffffff;
+  padding: 14px 36px;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.btn:hover {
+  background-color: #ffffff;
+  color: #0a0a0a;
+}
+.services {
+  padding: 100px 60px;
+  border-top: 1px solid #222;
+}
+
+.services h2 {
+  font-size: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  opacity: 0.4;
+  margin-bottom: 60px;
+}
+
+.cards {
+  display: flex;
+  gap: 40px;
+}
+
+.card {
+  flex: 1;
+  border: 1px solid #222;
+  padding: 40px;
+}
+
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+.card p {
+  opacity: 0.6;
+  line-height: 1.7;
+}
+
+.card:hover {
+  border-color: #ffffff;
+}
+.contact {
+  padding: 100px 60px;
+  border-top: 1px solid #222;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  opacity: 0.6;
+  margin-bottom: 40px;
+  font-size: 18px;
+}
+.btn {
+  display: inline-block;
+  border: 1px solid #ffffff;
+  padding: 14px 36px;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: all 0.5s ease; 
+}
+.card {
+  flex: 1;
+  border: 1px solid #222;
+  padding: 40px;
+  transition: all 0.5s ease;
+}
+@media (max-width: 768px) {
+  .navbar {
+    padding: 20px 24px;
+  }
+ .nav-links {
+    gap: 20px;
+  }
+
+  .hero {
+    padding: 80px 24px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .services {
+    padding: 60px 24px;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .contact {
+    padding: 60px 24px;
+  }
+
+  .contact h2 {
+    font-size: 32px;
+  }
+}
+.hidden {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.7s ease;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
